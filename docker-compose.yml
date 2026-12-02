@@ -1,0 +1,20 @@
+services:
+  trade-agent:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: hybrid-trade-agent
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./config:/app/config:ro
+    restart: unless-stopped
+    mem_limit: 768m
+    memswap_limit: 1g
+    cpus: "0.75"
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"

@@ -1,0 +1,26 @@
+assets:
+  SPY:
+    venue: alpaca_stock
+    min_weight: 0.15
+    max_weight: 0.45
+  GLD:
+    venue: alpaca_stock
+    min_weight: 0.10
+    max_weight: 0.35
+  TLT:
+    venue: alpaca_stock
+    min_weight: 0.05
+    max_weight: 0.30
+  BTC/USD:
+    venue: ccxt_crypto
+    min_weight: 0.05
+    max_weight: 0.35
+  ETH/USD:
+    venue: ccxt_crypto
+    min_weight: 0.00
+    max_weight: 0.25
+
+quant_ratio: 0.60
+llm_ratio: 0.40
+drift_threshold: 0.04
+vol_lookback_days: 30
